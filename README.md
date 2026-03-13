@@ -8,11 +8,17 @@ The goal of this project is to practice frontend layout building, UI structuring
 🚀 Features
 
 ✔ Spotify-like Dark Theme Interface
+
 ✔ Sidebar Navigation Menu
+
 ✔ Music Library Section
+
 ✔ Playlist / Album Cards Layout
+
 ✔ Music Player Control Bar
+
 ✔ Album Artwork Display
+
 ✔ Responsive Flexbox Layout
 
 🧩 UI Sections
@@ -89,6 +95,7 @@ Spotify-UI-Clone
 │   ├── album_icon2.png
 │   ├── backward_icon.png
 │   └── other icons
+
 🎯 Learning Outcomes
 
 This project helped in understanding:
@@ -103,17 +110,6 @@ Building music player interfaces
 
 Organizing frontend components
 
-💡 Future Improvements
-
-Add JavaScript music functionality
-
-Implement play/pause controls
-
-Add animations and hover effects
-
-Make the layout fully responsive
-
-Convert into a React music player app
 
 📌 Project Preview
 
