@@ -1,5 +1,4 @@
-# -Spotify-Web-Player-UI-Clone
-
+# 🎵 Spotify Web Player UI Clone
 A Spotify-inspired music player interface built using HTML and CSS.
 This project recreates the layout of the Spotify Web Player, focusing on modern UI design, dark theme layout, and responsive component structure.
 
