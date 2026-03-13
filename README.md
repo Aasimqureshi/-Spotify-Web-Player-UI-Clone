@@ -22,6 +22,7 @@ The goal of this project is to practice frontend layout building, UI structuring
 ✔ Responsive Flexbox Layout
 
 🧩 UI Sections
+
 1️⃣ Sidebar Navigation
 
 Contains key navigation items such as:
